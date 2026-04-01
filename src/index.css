@@ -17,22 +17,6 @@
   --font-mono: ui-monospace, Consolas, monospace;
 }
 
-* {
-  box-sizing: border-box;
-}
-
-html,
-body,
-#root {
-  margin: 0;
-  padding: 0;
-  height: 100%;
-  width: 100%;
-  font-family: var(--font-body);
-  color: var(--color-ink);
-  background: var(--color-page);
-}
-
 @theme inline {
   --font-heading: var(--font-sans);
   --font-sans: 'Geist Variable', sans-serif;
@@ -148,6 +132,7 @@ body,
 @layer base {
   * {
     @apply border-border outline-ring/50;
+    box-sizing: border-box;
   }
   body {
     @apply bg-background text-foreground;
@@ -155,4 +140,80 @@ body,
   html {
     @apply font-sans;
   }
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  color: var(--color-ink);
+  background: var(--color-page);
+}
+
+/* Resume DOM rendering styles */
+.resume-dom-content {
+  padding: 40px;
+  background: #fffdf8;
+  font-family: "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
+  color: #201b18;
+  line-height: 1.6;
+}
+
+.resume-dom-content h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 4px;
+  color: #201b18;
+}
+
+.resume-dom-content h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 20px 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #e5e4e7;
+  color: #201b18;
+}
+
+.resume-dom-content h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 12px 0 4px;
+  color: #201b18;
+}
+
+.resume-dom-content p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.resume-dom-content ul,
+.resume-dom-content ol {
+  margin: 4px 0;
+  padding-left: 20px;
+  font-size: 14px;
+}
+
+.resume-dom-content li {
+  margin: 2px 0;
+}
+
+.resume-dom-content strong {
+  font-weight: 700;
+}
+
+.resume-dom-content em {
+  font-style: italic;
+  color: #6b6375;
+}
+
+.resume-dom-content hr {
+  border: none;
+  border-top: 1px solid #e5e4e7;
+  margin: 8px 0;
 }
